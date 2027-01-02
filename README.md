@@ -1,6 +1,8 @@
 # ContextFlow Reading
 
-Review web highlights, margin notes, and AI insights captured with [ContextFlow](https://pengheliu.github.io/ContextFlow/en/) directly inside Obsidian—jump back to exact source passages in your browser and resurface daily reading flashbacks.
+English | [简体中文](./README_zh.md)
+
+Review web highlights, margin notes, and AI insights captured with [ContextFlow 笺流](https://pengheliu.github.io/ContextFlow/en/) directly inside Obsidian—jump back to exact source passages in your browser and resurface daily reading flashbacks.
 
 Works on **Desktop (macOS, Windows, Linux)** and **Mobile (iOS, Android)** with zero cloud accounts, zero external servers, and zero telemetry.
 
@@ -13,10 +15,10 @@ Works on **Desktop (macOS, Windows, Linux)** and **Mobile (iOS, Android)** with 
 - **Insert flashback into daily notes**: Run **Insert today's reading flashback into active note** to drop a formatted quote callout with wikilink and source jump-back link at your cursor.
 - **Live vault updates**: Automatically refreshes the open workbench when ContextFlow syncs new highlights or notes into your configured folder.
 
-## Two-step setup
+## Two-step setup (No desktop app required in v2.0+)
 
-1. Install the free, open-source ContextFlow browser extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ccfceamocjajbcjaaghhkelkhimhgfnb) (works in Chrome, Edge, Arc, and Brave) or test it first in the [interactive sandbox](https://pengheliu.github.io/ContextFlow/en/try.html).
-2. Send notes to this vault from the extension (`obsidian://new` / Markdown download) or connect the optional ContextFlow desktop companion to continuously sync into your vault folder (default: `ContextFlow/`).
+1. Install the free, MIT open-source **ContextFlow 笺流** browser extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ccfceamocjajbcjaaghhkelkhimhgfnb) (works in Chrome, Edge, Arc, and Brave), or try it first in the [interactive sandbox](https://pengheliu.github.io/ContextFlow/en/try.html).
+2. Open ContextFlow's extension settings and bind your local Obsidian vault folder (default subfolder: `ContextFlow/`) directly via the browser File System Access API—**no desktop companion required** for continuous single-file sync or offline **Vault Radar** (automatic past-note recall while reading). You can also send one-off notes via `obsidian://new` / Markdown download, or optionally pair the desktop companion if you want local CLI agents (Claude Code, Codex, OpenCode, etc.).
 
 ## Commands
 
